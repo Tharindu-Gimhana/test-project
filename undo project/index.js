@@ -5,9 +5,12 @@ import jwt from "jsonwebtoken";
 import productrouter from "./routes/productrouter.js";
 import dotenv from "dotenv";
 
+
+
+
 dotenv.config()
 
-
+console.log("hi")
 
 
 const app = express();
