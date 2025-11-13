@@ -1,0 +1,2 @@
+mongodb+srv://tharindu:1234@cluster0.krdcqvx.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0==>MONGO_URL 
+secretkey96$2025==>SECRETKEY
